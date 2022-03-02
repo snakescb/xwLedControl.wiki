@@ -1,5 +1,3 @@
-Inline resistor calculation
-
 # General principle
 The inline resistor needs to be connected based on the forward voltage of your LED's, the maximum allowed current, and the battery you connect to the controller. Inline resistors will produce heat, and there are bigger and smaller resistors available accepting more or less heatload.
 If you are programming your LED outputs to just flash (maybe for beacon lights), you can come away with smaller resistance than theoretically required. You also can use the Channel Dimming setting on your channel, to reduce the maximum voltage the controller will put on your resistor and LED, to reduce the heat generated.
