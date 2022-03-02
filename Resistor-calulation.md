@@ -18,7 +18,9 @@ If you connect a fully charged 3s LiPo to the controller, which has 12.4 Volts, 
 * _**R**_ is the resistance on Ohm of the inline resistor
 * _**P**_ is the heat in Watt your resistor will generate
 
-### Minimal resistor required for constant full brightness
+### Minimal resistance required for constant full brightness on LED without damage
 `R = ( Uout - Uled ) / Iled`<br>
-`P = ( Uout - Uled ) * Iled * Iled`<br>
+`P =  ( Uout - Uled ) * Iled  = R * Iled * Iled`<br>
 `Iled = ( Uout - Uled ) / R`
+
+### Table for common LED's and batteries
