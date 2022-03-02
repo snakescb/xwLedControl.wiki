@@ -9,16 +9,15 @@ If you connect a fully charged 3s LiPo to the controller, which has 12.4 Volts, 
 * Use the channel dim setting: You can program the maximum voltage individually on each output channel. Even if you program an LED object at the highest brightness setting, the controller will make sure it is not putting out more voltage, than you programmed in the channel dim. Make sure you program this setting BEFORE you connect the battery to the controller.
 * Use several LED's in series: If you connect two high brightness LED's having 3V forward voltage each, the "total" LED will have 6V forward voltage, and therefore reduce the required resistor connected to it and generate less heat. 
 
-# Calculations
+# Minimal resistance required for constant full brightness on LED without damage
 * _**Uled**_ is the forward voltage in Volt for the LED, normally given in the datasheet or the shop your purchase from
 * _**Iled**_ it the current in Ampere flowing through our LED, it must not exceed what you LED can take, or it will be destroyed
 * _**Uout**_ is the maximum voltage in Volt the controller is putting to the output. If the channel dim is at 100%, this is equal to the voltage of your fully charged battery connected to the controller.
 * _**R**_ is the resistance on Ohm of the inline resistor
 * _**P**_ is the heat in Watt your resistor will generate
 
-## Minimal resistance required for constant full brightness on LED without damage
 `R = ( Uout - Uled ) / Iled`<br>
 `P =  ( Uout - Uled ) * Iled  = R * Iled * Iled`<br>
 `Iled = ( Uout - Uled ) / R`
 
-## Table for common LED's and batteries
+# Table for common LED's and batteries
