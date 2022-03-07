@@ -1,6 +1,6 @@
 # Framework and Driver
 
-## .net Framework
+## .NET Framework
 The software is using the .netcore 3.1 x86 Desktop runtime, which must be manually installed before running the software. The framework can be downloaded directly from Microsoft here: [.NET Desktop Runtime 3.1.22](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-3.1.22-windows-x86-installer) 
 
 ## USB Driver
