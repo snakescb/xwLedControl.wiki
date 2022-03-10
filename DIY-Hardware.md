@@ -27,5 +27,12 @@ After order, PCB's normally arrive within 2 weeks.
 The USB Controller on the boards needs to be configured on a new board, so it can control the Reset and Boot0 pins of the microcontroller, required for firmware download. The configuration can be stored on the chip using the official Scilabs software.
 * Download and install [Scilabs Simplicity Studio ](https://www.silabs.com/developers/simplicity-studio)
 * When installed and running, connect the xwLedControl to the PC, and it will be recognized by Simplicity Studio
+* Download the usb configuration from [here](https://github.com/snakescb/xwLedControl/tree/main/Firmware/usbconfig)
+* Open the configuration in Simplicity Studio, and write it to your device
+
+## Firmware installation
+One the USB configuration is done, you can install the device firmware through the Firmware tab in the xwLedConfigurator
+
+
 
 
