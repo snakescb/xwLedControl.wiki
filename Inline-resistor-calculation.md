@@ -21,3 +21,5 @@ If you connect a fully charged 3s LiPo to the controller, which has 12.4 Volts, 
 `Iled = ( Uout - Uled ) / R`
 
 # Table for common LED's and batteries
+![res](https://user-images.githubusercontent.com/10495848/157647592-45db4343-4c94-4d35-88c9-eabc57d9f62b.png)
+
