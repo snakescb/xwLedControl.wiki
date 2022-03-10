@@ -31,7 +31,7 @@ The USB Controller on the boards needs to be configured on a new board, so it ca
 * Open the configuration in Simplicity Studio, and write it to your device
 
 ## Firmware installation
-One the USB configuration is done, you can install the device firmware through the Firmware tab in the xwLedConfigurator
+One the USB configuration is done, you can install the device firmware through the firmware tab in the xwLedConfigurator
 
 
 
