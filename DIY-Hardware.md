@@ -22,5 +22,10 @@ After order, PCB's normally arrive within 2 weeks.
 * The system will upload the Bill of Materials and Pick and Place files automatically, when done, click "Next"
 * In the next screen, the system will check if all the required parts can be sourced. If you don't see an "inventory shortage" message, all parts are available, and you can click "Next" to see the final price and finish your order
 
+# Prepare your own Hardware
+## USB Configuration
+The USB Controller on the boards needs to be configured on a new board, so it can control the Reset and Boot0 pins of the microcontroller, required for firmware download. The configuration can be stored on the chip using the official Scilabs software.
+* Download and install [Scilabs Simplicity Studio ](https://www.silabs.com/developers/simplicity-studio)
+* When installed and running, connect the xwLedControl to the PC, and it will be recognized by Simplicity Studio
 
 
